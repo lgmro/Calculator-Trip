@@ -27,7 +27,7 @@
               id="origin"
               name="origin"
               list="cities-list"
-              autocomplete="off"
+              autocomplete="on"
               placeholder="Digite a cidade de origem"
             />
           </div>
@@ -40,12 +40,15 @@
               id="destination"
               name="destination"
               list="cities-list"
-              autocomplete="off"
+              autocomplete="on"
               placeholder="Digite a cidade de destino"
             />
+            <div id="destination-suggestions" class="calculator__suggestions hidden"></div>
           </div>
 
           <datalist id="cities-list"></datalist>
+
+          <div id="origin-suggestions" class="calculator__suggestions hidden"></div>
 
           <div class="calculator__field-group">
             <label class="calculator__label" for="distance">Distância (km)</label>
@@ -54,7 +57,7 @@
               type="number"
               id="distance"
               name="distance"
-              readonly
+              disabled
               placeholder="0"
             />
             <p class="calculator__helper-text">A distância será preenchida automaticamente</p>
@@ -149,7 +152,7 @@
       <div class="footer__content container">Desenvolvido por Lucas Gabriel</div>
     </footer>
 
-    <script src="js/routes-data.js"></script>
+    <script src="js/router-data.js"></script>
     <script src="js/config.js"></script>
     <script src="js/calculator.js"></script>
     <script src="js/ui.js"></script>
